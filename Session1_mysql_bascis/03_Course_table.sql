@@ -32,7 +32,7 @@ CREATE TABLE course
     
     course_name VARCHAR(50) NOT NULL,
     
-    course_code INT UNIQUE,
+    course_code VARCHAR(10) UNIQUE,
     
     course_duration INT CHECK (course_duration>0),
     
