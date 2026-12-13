@@ -1,4 +1,4 @@
-## Screenshots
+## Screenshot
 
 ### Part 1 – INDEX
 
