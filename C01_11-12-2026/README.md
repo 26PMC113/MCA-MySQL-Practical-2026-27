@@ -8,7 +8,8 @@
 
 ![Part 1.3](Screenshots/index3.png)
 
-![Part 1.3](Screenshots/index4.png)
+![Part 1.4](Screenshots/index4.png)
+
 
 ### Part 2 – TRUNCATE
 
@@ -23,8 +24,7 @@
 
 ![Part 3.1](Screenshots/drop1.png)
 
-
-![Part 3.1](Screenshots/drop2.png)
+![Part 3.2](Screenshots/drop2.png)
 
 
 ### Part 4 – INTEGRATED CHALLENGE
@@ -33,6 +33,6 @@
 
 ![Part 4.2](Screenshots/int2.png)
 
-![Part 4.2](Screenshots/int3.png)
+![Part 4.3](Screenshots/int3.png)
 
-![Part 4.2](Screenshots/int4.png)
+![Part 4.4](Screenshots/int4.png)
